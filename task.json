@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open Workspace Layout",
+      "type": "shell",
+      "command": "echo",
+      "args": ["Opening files..."],
+      "problemMatcher": []
+    }
+  ]
+}
